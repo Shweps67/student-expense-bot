@@ -1,3 +1,7 @@
 numpy
 pandas
 matplotlib
+aiogram>=3.4
+python-dotenv
+tzdata
+pytest
